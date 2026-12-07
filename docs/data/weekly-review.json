@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T10:25:33+00:00",
-  "period_start": "2026-11-23T10:25:33.607116+00:00",
+  "generated_at": "2026-12-07T10:24:08+00:00",
+  "period_start": "2026-11-30T10:24:08.078352+00:00",
   "method": "依蒐集紀錄產生的規則式週檢查；尚未接入使用者行為分析或 AI 語意核實。",
   "proposals": [
     {
-      "id": "weekly-verification-2026-11-30",
+      "id": "weekly-verification-2026-12-07",
       "evidence_type": "情報影響",
-      "problem": "本週蒐集 113 筆情報，尚需核實及判斷對查詢流程的影響。",
+      "problem": "本週蒐集 125 筆情報，尚需核實及判斷對查詢流程的影響。",
       "proposal": "核對官方依據，補齊生效/截止日期；確認後才更新規則資料。",
       "evidence_urls": [
-        "https://frequentmiler.com/instant-gift-card-deals/",
-        "https://frequentmiler.com/office-depot-officemax-visa-gift-cards/",
-        "https://frequentmiler.com/aeroplan-improving-points-expiration-policy-36-months-extensions-reinstatements-and-more/",
-        "https://onemileatatime.com/news/air-france-klm-group-plans-name-change/",
-        "https://onemileatatime.com/guides/tipping-flight-attendants/"
+        "https://frequentmiler.com/20-more-points-miles-quirks-to-be-aware-of/",
+        "https://onemileatatime.com/reviews/credit-cards/american-express/amex-platinum-airport-lounge-access/",
+        "https://onemileatatime.com/news/park-hyatt-riviera-maya-cancun/",
+        "https://onemileatatime.com/guides/best-airline-brands/",
+        "https://onemileatatime.com/news/china-southern-new-a350-business-class/"
       ],
       "acceptance": "每項正式規則具有官方連結、查核日期與適用條件。",
       "status": "待評估"
