@@ -1,8 +1,60 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T15:17:59+00:00",
-  "last_success_at": "2026-12-12T15:17:59+00:00",
+  "updated_at": "2026-12-13T14:04:41+00:00",
+  "last_success_at": "2026-12-13T14:04:41+00:00",
   "articles": [
+    {
+      "id": "b2a918cdba523adc239db990",
+      "source_id": "one-mile-at-a-time",
+      "source": "One Mile at a Time",
+      "url": "https://onemileatatime.com/reviews/credit-cards/american-express/amex-gold-card-bonus/",
+      "title": "Amex Gold Card Bonus: As High As 100K Points Welcome Offer (Check Yours)",
+      "published_at": "2026-12-13T12:38:29+00:00",
+      "collected_at": "2026-12-13T14:04:41+00:00",
+      "verification": "待核實",
+      "official_evidence": null,
+      "fingerprint": "74f338c3ae9c7b8f3bbf826359f9df7f143867b5ee8419e05490d872cf709119",
+      "category": "限時優惠"
+    },
+    {
+      "id": "56f237e4fae755c91c2de8bd",
+      "source_id": "one-mile-at-a-time",
+      "source": "One Mile at a Time",
+      "url": "https://onemileatatime.com/reviews/four-seasons-cabo-del-sol/",
+      "title": "Four Seasons Cabo Del Sol Review: A Stellar, Family Friendly Los Cabos Resort",
+      "published_at": "2026-12-13T11:28:17+00:00",
+      "collected_at": "2026-12-13T14:04:41+00:00",
+      "verification": "待核實",
+      "official_evidence": null,
+      "fingerprint": "8a631977fc07a53cdaa22d0ffc12ed4e9f1414b7396f9c4095a41eff144daf59",
+      "category": "其他"
+    },
+    {
+      "id": "74abca15eb703685bab7fdf8",
+      "source_id": "one-mile-at-a-time",
+      "source": "One Mile at a Time",
+      "url": "https://onemileatatime.com/weekly-review/2026-12-12/",
+      "title": "Weekly Review: December 12, 2026",
+      "published_at": "2026-12-12T21:50:00+00:00",
+      "collected_at": "2026-12-13T14:04:41+00:00",
+      "verification": "待核實",
+      "official_evidence": null,
+      "fingerprint": "2417771388d42d40e5d472ab171698cbaf526a00865df4822b630a5ad7ad53be",
+      "category": "其他"
+    },
+    {
+      "id": "752bb2d9a9cc87637b5058e2",
+      "source_id": "one-mile-at-a-time",
+      "source": "One Mile at a Time",
+      "url": "https://onemileatatime.com/deals/american-aadvantage-bonus-miles-promo/",
+      "title": "Easy 100 Free American AAdvantage Miles, Extends Mileage Expiration",
+      "published_at": "2026-12-12T18:51:17+00:00",
+      "collected_at": "2026-12-13T14:04:41+00:00",
+      "verification": "待核實",
+      "official_evidence": null,
+      "fingerprint": "940f0ecaa982efd26e5fe725bedf0c8a59c8b2b2eef27fec33df9e6854e9722c",
+      "category": "其他"
+    },
     {
       "id": "6a06a78b1eed339cb38bb167",
       "source_id": "frequent-miler",
@@ -5917,14 +5969,14 @@
       "source_id": "frequent-miler",
       "source": "Frequent Miler",
       "url": "https://frequentmiler.com/last-chance-deals/",
-      "title": "Last Chance Deals: Virgin & Venture Rewards increased welcome offers, Marriott & IHG points sales, & more",
-      "published_at": "2026-12-06T02:45:56+00:00",
+      "title": "Last Chance Deals: $50 back on $100 through Rakuten; Up to 25X at Amazon, a Southwest Companion Pass with a welcome offer, & more",
+      "published_at": "2026-12-13T02:45:20+00:00",
       "collected_at": "2026-11-17T15:18:57+00:00",
       "verification": "待核實",
       "official_evidence": null,
-      "fingerprint": "c5a43e3e503d0e8262efdebf2ebedde1ccd7c4d089f90956996169a8eb5b0589",
+      "fingerprint": "f6fe4d0f90b9d50647b5e045555db5fd75b16856ff88b1dd8b7bac0bb6ed9aaf",
       "category": "限時優惠",
-      "changed_at": "2026-12-06T08:29:22+00:00"
+      "changed_at": "2026-12-13T14:04:44+00:00"
     },
     {
       "id": "559ca97821d5c8d2ad89e26e",
@@ -6293,9 +6345,9 @@
     }
   ],
   "latest_run": {
-    "run_id": "48990526475",
-    "started_at": "2026-12-12T15:17:59+00:00",
-    "finished_at": "2026-12-12T15:18:01+00:00",
+    "run_id": "49119116191",
+    "started_at": "2026-12-13T14:04:41+00:00",
+    "finished_at": "2026-12-13T14:04:44+00:00",
     "status": "success",
     "registry": "google_sheets",
     "registry_error": null,
@@ -6303,25 +6355,25 @@
       {
         "source_id": "frequent-miler",
         "source": "Frequent Miler",
-        "checked_at": "2026-12-12T15:17:59+00:00",
-        "new": 7,
-        "changed": 0,
+        "checked_at": "2026-12-13T14:04:41+00:00",
+        "new": 0,
+        "changed": 1,
         "status": "success_new",
         "fetched": 20
       },
       {
         "source_id": "one-mile-at-a-time",
         "source": "One Mile at a Time",
-        "checked_at": "2026-12-12T15:17:59+00:00",
-        "new": 6,
-        "changed": 1,
+        "checked_at": "2026-12-13T14:04:41+00:00",
+        "new": 4,
+        "changed": 0,
         "status": "success_new",
         "fetched": 25
       },
       {
         "source_id": "finnair-rules",
         "source": "Finnair Plus 官方規則",
-        "checked_at": "2026-12-12T15:17:59+00:00",
+        "checked_at": "2026-12-13T14:04:41+00:00",
         "new": 0,
         "changed": 0,
         "status": "skipped",
@@ -6330,7 +6382,7 @@
       {
         "source_id": "eva-awards",
         "source": "長榮航空 Infinity MileageLands 獎勵機票",
-        "checked_at": "2026-12-12T15:17:59+00:00",
+        "checked_at": "2026-12-13T14:04:41+00:00",
         "new": 0,
         "changed": 0,
         "status": "skipped",
