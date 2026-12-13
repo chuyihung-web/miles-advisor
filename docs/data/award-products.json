@@ -1,0 +1,75 @@
+{
+  "asOf": "2026-12-13",
+  "products": [
+    {
+      "id": "ci_skyteam",
+      "program": "dynasty_flyer",
+      "alliance": "天合聯盟",
+      "name": "華航天合聯盟獎勵",
+      "mode": "regional",
+      "status": "rules_only",
+      "source": "https://www.china-airlines.com/tw/zh/member/miles/redeem/reward-ticket?tab=skyteam-reward-ticket",
+      "until": "2026-12-27",
+      "rules": {
+        "oneway": {
+          "maxSegments": 3,
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {
+          "maxSegments": 6,
+          "maxStops": 1,
+          "maxOpens": 1
+        }
+      },
+      "notes": "依最高艙等計價；開口與停留須符合區域及方向限制；不可同時跨兩大洋。價格需官方查詢。"
+    },
+    {
+      "id": "ci_skyteam_new",
+      "program": "dynasty_flyer",
+      "alliance": "天合聯盟",
+      "name": "華航天合聯盟獎勵（新制）",
+      "mode": "regional",
+      "status": "pending",
+      "from": "2026-12-28",
+      "source": "https://www.china-airlines.com/tw/en/member/announcements/20261125.html",
+      "notes": "新制需完成逐項核對，不沿用舊制價格。"
+    },
+    {
+      "id": "ac_partner",
+      "program": "aeroplan",
+      "alliance": "星空聯盟",
+      "name": "Aeroplan 夥伴獎勵",
+      "mode": "region_distance",
+      "status": "rules_only",
+      "source": "https://www.aircanada.com/us/en/aco/home/aeroplan/legal/aeroplan-flight-reward-policy.html",
+      "rules": {
+        "oneway": {
+          "maxSegments": 6
+        }
+      },
+      "notes": "每方向最多6飛行航段；停留點不可開口；實際價格依區域、距離、營運航空與票種查詢。"
+    },
+    {
+      "id": "sq_rtw",
+      "program": "krisflyer",
+      "alliance": "星空聯盟",
+      "name": "KrisFlyer 環球獎勵",
+      "mode": "fixed",
+      "status": "retired",
+      "until": "2024-04-30",
+      "source": "https://www.singaporeair.com/zh_TW/tw/ppsclub-krisflyer/use-miles/redeem-miles/star-alliance-round-the-world-award/",
+      "notes": "2024/5/1起停止提供，不可新開票。"
+    },
+    {
+      "id": "am_multi",
+      "program": "asia_miles",
+      "alliance": "寰宇一家",
+      "name": "亞洲萬里通多航空公司獎勵",
+      "mode": "distance",
+      "status": "preview",
+      "source": "https://www.cathaypacific.com/",
+      "notes": "參考試算；官方表格仍待逐項核對。"
+    }
+  ]
+}
