@@ -19,7 +19,8 @@
         "return": {
           "maxSegments": 6,
           "maxStops": 1,
-          "maxOpens": 1
+          "maxOpens": 1,
+          "maxSegmentsIncludingOpens": 6
         }
       },
       "notes": "依最高艙等計價；開口與停留須符合區域及方向限制；不可同時跨兩大洋。價格需官方查詢。"
@@ -32,7 +33,7 @@
       "mode": "regional",
       "status": "rules_only",
       "from": "2026-12-28",
-      "source": "https://www.china-airlines.com/cn/zh/member/announcements/20261125",
+      "source": "https://www.china-airlines.com/tw/en/member/announcements/20261125",
       "notes": "2026-12-28起來回票不得中停；其他限制及新版價格待核對。新制亦適用於公告指定的行程變更。",
       "rules": {
         "return": {
@@ -104,7 +105,7 @@
       "name": "JAL oneworld 多航空公司獎勵",
       "mode": "distance",
       "status": "verified",
-      "source": "https://www.jal.co.jp/jp/en/jalmile/use/partner_air/oneworld/miles.html/1000",
+      "source": "https://www.jal.co.jp/jp/en/jalmile/use/partner_air/oneworld/mileage.html",
       "rulesSource": "https://www.jal.co.jp/jp/en/jalmile/use/partner_air/oneworld/conditions.html",
       "rules": {
         "oneway": {
