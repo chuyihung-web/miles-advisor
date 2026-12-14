@@ -96,6 +96,315 @@
         "first": 480000
       },
       "notes": "僅為里程估算；須另核對跨兩洋、單一方向、出發國、旅行天數及城市國家限制。"
+    },
+    {
+      "id": "jal_oneworld",
+      "program": "jal",
+      "alliance": "寰宇一家",
+      "name": "JAL oneworld 多航空公司獎勵",
+      "mode": "distance",
+      "status": "verified",
+      "source": "https://www.jal.co.jp/jp/en/jalmile/use/partner_air/oneworld/miles.html/1000",
+      "rulesSource": "https://www.jal.co.jp/jp/en/jalmile/use/partner_air/oneworld/conditions.html",
+      "rules": {
+        "oneway": {
+          "maxSegments": 8,
+          "maxStops": 7,
+          "maxOpens": 1,
+          "maxStopsAndOpens": 7
+        },
+        "return": {
+          "maxSegments": 8,
+          "maxStops": 7,
+          "maxOpens": 1,
+          "maxStopsAndOpens": 7
+        },
+        "rtw": {
+          "maxSegments": 8,
+          "maxStops": 7,
+          "maxOpens": 1,
+          "maxStopsAndOpens": 7
+        },
+        "multi": {
+          "maxSegments": 8,
+          "maxStops": 7,
+          "maxOpens": 1,
+          "maxStopsAndOpens": 7
+        }
+      },
+      "bands": [
+        {
+          "max": 4000,
+          "eco": 25000,
+          "biz": 48000,
+          "first": 72000
+        },
+        {
+          "max": 8000,
+          "eco": 40000,
+          "biz": 80000,
+          "first": 100000
+        },
+        {
+          "max": 10000,
+          "eco": 50000,
+          "biz": 85000,
+          "first": 110000
+        },
+        {
+          "max": 12000,
+          "eco": 60000,
+          "biz": 110000,
+          "first": 160000
+        },
+        {
+          "max": 14000,
+          "eco": 70000,
+          "biz": 115000,
+          "first": 165000
+        },
+        {
+          "max": 20000,
+          "eco": 90000,
+          "biz": 120000,
+          "first": 170000
+        },
+        {
+          "max": 25000,
+          "eco": 120000,
+          "biz": 150000,
+          "first": 230000
+        },
+        {
+          "max": 29000,
+          "eco": 140000,
+          "biz": 190000,
+          "first": 280000
+        },
+        {
+          "max": 34000,
+          "eco": 150000,
+          "biz": 200000,
+          "first": 300000
+        },
+        {
+          "max": 50000,
+          "eco": 160000,
+          "biz": 220000,
+          "first": 330000
+        }
+      ],
+      "notes": "輸入飛行航段總距離，不含地面航段；停留欄不含地面航段，系統另加開口數。需另查航空公司組合、回頭路、城市及會員居住地限制。混艙按較高艙等。"
+    },
+    {
+      "id": "br_own_tw_hkm",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮／立榮自營：台灣－香港／澳門",
+      "mode": "regional",
+      "status": "verified",
+      "routeCategory": "tw_hkm",
+      "source": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "rules": {
+        "oneway": {
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {}
+      },
+      "prices": {
+        "tw_hkm": {
+          "tw_hkm": {
+            "oneway": {
+              "eco": 10000,
+              "biz": 25000
+            },
+            "return": {
+              "eco": 20000,
+              "biz": 50000
+            }
+          }
+        }
+      },
+      "notes": "只適用所列航線分類及長榮／立榮自營國際線、單一艙等。美洲指定航點為ORD、JFK、IAH、DFW、IAD、YYZ。其他行程規則及機位須另查。"
+    },
+    {
+      "id": "br_own_asia",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮／立榮自營：亞洲區內其他航線",
+      "mode": "regional",
+      "status": "verified",
+      "routeCategory": "asia",
+      "source": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "rules": {
+        "oneway": {
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {}
+      },
+      "prices": {
+        "asia": {
+          "asia": {
+            "oneway": {
+              "eco": 17500,
+              "biz": 25000,
+              "prem_eco": 20000
+            },
+            "return": {
+              "eco": 35000,
+              "biz": 50000,
+              "prem_eco": 40000
+            }
+          }
+        }
+      },
+      "notes": "只適用所列航線分類及長榮／立榮自營國際線、單一艙等。美洲指定航點為ORD、JFK、IAH、DFW、IAD、YYZ。其他行程規則及機位須另查。"
+    },
+    {
+      "id": "br_own_oceania",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮／立榮自營：亞洲－大洋洲",
+      "mode": "regional",
+      "status": "verified",
+      "routeCategory": "oceania",
+      "source": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "rules": {
+        "oneway": {
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {}
+      },
+      "prices": {
+        "oceania": {
+          "oceania": {
+            "oneway": {
+              "eco": 50000,
+              "biz": 75000
+            },
+            "return": {
+              "eco": 100000,
+              "biz": 150000
+            }
+          }
+        }
+      },
+      "notes": "只適用所列航線分類及長榮／立榮自營國際線、單一艙等。美洲指定航點為ORD、JFK、IAH、DFW、IAD、YYZ。其他行程規則及機位須另查。"
+    },
+    {
+      "id": "br_own_america",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮／立榮自營：亞洲－美洲一般航點",
+      "mode": "regional",
+      "status": "verified",
+      "routeCategory": "america",
+      "source": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "rules": {
+        "oneway": {
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {}
+      },
+      "prices": {
+        "america": {
+          "america": {
+            "oneway": {
+              "eco": 50000,
+              "biz": 75000,
+              "prem_eco": 55000
+            },
+            "return": {
+              "eco": 100000,
+              "biz": 150000,
+              "prem_eco": 110000
+            }
+          }
+        }
+      },
+      "notes": "只適用所列航線分類及長榮／立榮自營國際線、單一艙等。美洲指定航點為ORD、JFK、IAH、DFW、IAD、YYZ。其他行程規則及機位須另查。"
+    },
+    {
+      "id": "br_own_america_special",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮／立榮自營：亞洲－美洲指定航點",
+      "mode": "regional",
+      "status": "verified",
+      "routeCategory": "america_special",
+      "source": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "rules": {
+        "oneway": {
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {}
+      },
+      "prices": {
+        "america_special": {
+          "america_special": {
+            "oneway": {
+              "eco": 55000,
+              "biz": 80000,
+              "prem_eco": 60000
+            },
+            "return": {
+              "eco": 110000,
+              "biz": 160000,
+              "prem_eco": 120000
+            }
+          }
+        }
+      },
+      "notes": "只適用所列航線分類及長榮／立榮自營國際線、單一艙等。美洲指定航點為ORD、JFK、IAH、DFW、IAD、YYZ。其他行程規則及機位須另查。"
+    },
+    {
+      "id": "br_own_europe",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮／立榮自營：亞洲－歐洲",
+      "mode": "regional",
+      "status": "verified",
+      "routeCategory": "europe",
+      "source": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "rules": {
+        "oneway": {
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {}
+      },
+      "prices": {
+        "europe": {
+          "europe": {
+            "oneway": {
+              "eco": 50000,
+              "biz": 75000,
+              "prem_eco": 55000
+            },
+            "return": {
+              "eco": 100000,
+              "biz": 150000,
+              "prem_eco": 110000
+            }
+          }
+        }
+      },
+      "notes": "只適用所列航線分類及長榮／立榮自營國際線、單一艙等。美洲指定航點為ORD、JFK、IAH、DFW、IAD、YYZ。其他行程規則及機位須另查。"
+    },
+    {
+      "id": "fb_dynamic",
+      "program": "flying_blue",
+      "alliance": "天合聯盟",
+      "name": "Flying Blue 獎勵機票",
+      "mode": "dynamic",
+      "status": "rules_only",
+      "source": "https://www.flyingblue.com/en/earn-spend/flights/rewards?country=UK",
+      "notes": "依官方即時搜尋報價，不將最低促銷價視為固定價格。"
     }
   ]
 }
