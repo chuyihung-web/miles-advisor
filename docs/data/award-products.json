@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-14",
   "products": [
     {
       "id": "ci_skyteam",
@@ -30,10 +30,15 @@
       "alliance": "天合聯盟",
       "name": "華航天合聯盟獎勵（新制）",
       "mode": "regional",
-      "status": "pending",
+      "status": "rules_only",
       "from": "2026-12-28",
-      "source": "https://www.china-airlines.com/tw/en/member/announcements/20261125.html",
-      "notes": "新制需完成逐項核對，不沿用舊制價格。"
+      "source": "https://www.china-airlines.com/cn/zh/member/announcements/20261125",
+      "notes": "2026-12-28起來回票不得中停；其他限制及新版價格待核對。新制亦適用於公告指定的行程變更。",
+      "rules": {
+        "return": {
+          "maxStops": 0
+        }
+      }
     },
     {
       "id": "ac_partner",
@@ -70,6 +75,27 @@
       "status": "preview",
       "source": "https://www.cathaypacific.com/",
       "notes": "參考試算；官方表格仍待逐項核對。"
+    },
+    {
+      "id": "br_star_rtw",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮星空聯盟環球酬賓機票",
+      "mode": "fixed",
+      "status": "verified",
+      "source": "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/star-alliance/",
+      "rules": {
+        "rtw": {
+          "maxSegments": 10,
+          "maxStops": 7
+        }
+      },
+      "prices": {
+        "eco": 180000,
+        "biz": 325000,
+        "first": 480000
+      },
+      "notes": "僅為里程估算；須另核對跨兩洋、單一方向、出發國、旅行天數及城市國家限制。"
     }
   ]
 }
