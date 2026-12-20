@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-20",
   "products": [
     {
       "id": "ci_skyteam",
@@ -23,7 +23,8 @@
           "maxSegmentsIncludingOpens": 6
         }
       },
-      "notes": "依最高艙等計價；開口與停留須符合區域及方向限制；不可同時跨兩大洋。價格需官方查詢。"
+      "notes": "依最高艙等計價；開口與停留須符合區域及方向限制；不可同時跨兩大洋。價格需官方查詢。",
+      "checkedOn": "2026-12-20"
     },
     {
       "id": "ci_skyteam_new",
@@ -33,13 +34,14 @@
       "mode": "regional",
       "status": "rules_only",
       "from": "2026-12-28",
-      "source": "https://www.china-airlines.com/tw/en/member/announcements/20261125",
-      "notes": "2026-12-28起來回票不得中停；其他限制及新版價格待核對。新制亦適用於公告指定的行程變更。",
+      "source": "https://www.china-airlines.com/sea/ma/member/announcements/20261125.html",
+      "notes": "2026-12-28 起新開票的來回票不允許中停，里程標準同步調整，改日／改航班重開票費為 USD 100；舊票重開票有過渡規則，須另查。不將舊價套用新制。",
       "rules": {
         "return": {
           "maxStops": 0
         }
-      }
+      },
+      "checkedOn": "2026-12-20"
     },
     {
       "id": "ac_partner",
@@ -48,13 +50,19 @@
       "name": "Aeroplan 夥伴獎勵",
       "mode": "region_distance",
       "status": "rules_only",
-      "source": "https://www.aircanada.com/us/en/aco/home/aeroplan/legal/aeroplan-flight-reward-policy.html",
+      "source": "https://www.aircanada.com/ca/en/aco/home/aeroplan/legal/aeroplan-flight-reward-policy.html",
       "rules": {
         "oneway": {
-          "maxSegments": 6
+          "maxSegments": 6,
+          "maxStops": 1
+        },
+        "return": {
+          "maxSegments": 12,
+          "maxStops": 2
         }
       },
-      "notes": "每方向最多6飛行航段；停留點不可開口；實際價格依區域、距離、營運航空與票種查詢。"
+      "notes": "每方向最多6個飛行航段，整筆訂位最多12段；每方向最多1次中停，最多45天；加拿大、美國及中國不允許中停。中停點不可開口。來回檢查僅為總量，仍須逐方向及地點查核；報價依官方。",
+      "checkedOn": "2026-12-20"
     },
     {
       "id": "sq_rtw",
@@ -75,7 +83,33 @@
       "mode": "distance",
       "status": "preview",
       "source": "https://www.cathaypacific.com/",
-      "notes": "參考試算；官方表格仍待逐項核對。"
+      "notes": "2026現行條款與已公布的2027條款之多航司獎勵均以最高艙等計算，上限50,000飛行英里、5次中停、2次轉機、2次開口。專屬規劃器可檢查航段；兌換表仍未官方逐項核對（preview）。",
+      "rulesSource": "https://www.cathaypacific.com/content/dam/cx/membership/tncs/cathay-membership-programme-tncs-20260817_en.pdf#page=26",
+      "futureRulesSource": "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-conditions-of-use-2027-enWW.pdf#page=16",
+      "checkedOn": "2026-12-20",
+      "rules": {
+        "oneway": {
+          "maxStops": 5,
+          "maxOpens": 2
+        },
+        "return": {
+          "maxStops": 5,
+          "maxOpens": 2
+        },
+        "multi": {
+          "maxStops": 5,
+          "maxOpens": 2
+        },
+        "rtw": {
+          "maxStops": 5,
+          "maxOpens": 2
+        }
+      },
+      "allowedCabins": [
+        "eco",
+        "biz",
+        "first"
+      ]
     },
     {
       "id": "br_star_rtw",
@@ -96,7 +130,8 @@
         "biz": 325000,
         "first": 480000
       },
-      "notes": "僅為里程估算；須另核對跨兩洋、單一方向、出發國、旅行天數及城市國家限制。"
+      "notes": "僅為里程估算；須另核對跨兩洋、單一方向、出發國、旅行天數及城市國家限制。",
+      "checkedOn": "2026-12-20"
     },
     {
       "id": "jal_oneworld",
@@ -105,7 +140,7 @@
       "name": "JAL oneworld 多航空公司獎勵",
       "mode": "distance",
       "status": "verified",
-      "source": "https://www.jal.co.jp/jp/en/jalmile/use/partner_air/oneworld/mileage.html",
+      "source": "https://www.jal.co.jp/tw/zhtw/jalmile/use/partner_air/oneworld/miles.html",
       "rulesSource": "https://www.jal.co.jp/jp/en/jalmile/use/partner_air/oneworld/conditions.html",
       "rules": {
         "oneway": {
@@ -195,7 +230,8 @@
           "first": 330000
         }
       ],
-      "notes": "輸入飛行航段總距離，不含地面航段；停留欄不含地面航段，系統另加開口數。需另查航空公司組合、回頭路、城市及會員居住地限制。混艙按較高艙等。"
+      "notes": "輸入飛行航段總距離，不含地面航段；停留欄不含地面航段，系統另加開口數。需另查航空公司組合、回頭路、城市及會員居住地限制。混艙按較高艙等。",
+      "checkedOn": "2026-12-20"
     },
     {
       "id": "br_own_tw_hkm",
@@ -211,7 +247,10 @@
           "maxStops": 0,
           "maxOpens": 0
         },
-        "return": {}
+        "return": {
+          "maxStops": 0,
+          "maxOpens": 2
+        }
       },
       "prices": {
         "tw_hkm": {
@@ -227,7 +266,8 @@
           }
         }
       },
-      "notes": "只適用所列航線分類及長榮／立榮自營國際線、單一艙等。美洲指定航點為ORD、JFK、IAH、DFW、IAD、YYZ。其他行程規則及機位須另查。"
+      "notes": "適用所列航線及長榮／立榮自營國際線。單程不可中停；短程來回不可中停。來回開口須符合區域規定；轉機、實際艙等及機位須另查。",
+      "checkedOn": "2026-12-20"
     },
     {
       "id": "br_own_asia",
@@ -243,7 +283,10 @@
           "maxStops": 0,
           "maxOpens": 0
         },
-        "return": {}
+        "return": {
+          "maxStops": 0,
+          "maxOpens": 2
+        }
       },
       "prices": {
         "asia": {
@@ -261,7 +304,8 @@
           }
         }
       },
-      "notes": "只適用所列航線分類及長榮／立榮自營國際線、單一艙等。美洲指定航點為ORD、JFK、IAH、DFW、IAD、YYZ。其他行程規則及機位須另查。"
+      "notes": "適用所列航線及長榮／立榮自營國際線。單程不可中停；短程來回不可中停。來回開口須符合區域規定；轉機、實際艙等及機位須另查。",
+      "checkedOn": "2026-12-20"
     },
     {
       "id": "br_own_oceania",
@@ -277,7 +321,10 @@
           "maxStops": 0,
           "maxOpens": 0
         },
-        "return": {}
+        "return": {
+          "maxStops": 1,
+          "maxOpens": 2
+        }
       },
       "prices": {
         "oceania": {
@@ -293,7 +340,8 @@
           }
         }
       },
-      "notes": "只適用所列航線分類及長榮／立榮自營國際線、單一艙等。美洲指定航點為ORD、JFK、IAH、DFW、IAD、YYZ。其他行程規則及機位須另查。"
+      "notes": "適用所列航線及長榮／立榮自營國際線。單程不可中停；長程來回最多中停一次。來回開口須符合區域規定；轉機、實際艙等及機位須另查。",
+      "checkedOn": "2026-12-20"
     },
     {
       "id": "br_own_america",
@@ -309,7 +357,10 @@
           "maxStops": 0,
           "maxOpens": 0
         },
-        "return": {}
+        "return": {
+          "maxStops": 1,
+          "maxOpens": 2
+        }
       },
       "prices": {
         "america": {
@@ -327,7 +378,8 @@
           }
         }
       },
-      "notes": "只適用所列航線分類及長榮／立榮自營國際線、單一艙等。美洲指定航點為ORD、JFK、IAH、DFW、IAD、YYZ。其他行程規則及機位須另查。"
+      "notes": "適用所列航線及長榮／立榮自營國際線。單程不可中停；長程來回最多中停一次。來回開口須符合區域規定；轉機、實際艙等及機位須另查。 美洲指定航點為 ORD、JFK、IAH、DFW、IAD、YYZ。",
+      "checkedOn": "2026-12-20"
     },
     {
       "id": "br_own_america_special",
@@ -343,7 +395,10 @@
           "maxStops": 0,
           "maxOpens": 0
         },
-        "return": {}
+        "return": {
+          "maxStops": 1,
+          "maxOpens": 2
+        }
       },
       "prices": {
         "america_special": {
@@ -361,7 +416,8 @@
           }
         }
       },
-      "notes": "只適用所列航線分類及長榮／立榮自營國際線、單一艙等。美洲指定航點為ORD、JFK、IAH、DFW、IAD、YYZ。其他行程規則及機位須另查。"
+      "notes": "適用所列航線及長榮／立榮自營國際線。單程不可中停；長程來回最多中停一次。來回開口須符合區域規定；轉機、實際艙等及機位須另查。 美洲指定航點為 ORD、JFK、IAH、DFW、IAD、YYZ。",
+      "checkedOn": "2026-12-20"
     },
     {
       "id": "br_own_europe",
@@ -377,7 +433,10 @@
           "maxStops": 0,
           "maxOpens": 0
         },
-        "return": {}
+        "return": {
+          "maxStops": 1,
+          "maxOpens": 2
+        }
       },
       "prices": {
         "europe": {
@@ -395,7 +454,8 @@
           }
         }
       },
-      "notes": "只適用所列航線分類及長榮／立榮自營國際線、單一艙等。美洲指定航點為ORD、JFK、IAH、DFW、IAD、YYZ。其他行程規則及機位須另查。"
+      "notes": "適用所列航線及長榮／立榮自營國際線。單程不可中停；長程來回最多中停一次。來回開口須符合區域規定；轉機、實際艙等及機位須另查。",
+      "checkedOn": "2026-12-20"
     },
     {
       "id": "fb_dynamic",
