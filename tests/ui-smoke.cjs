@@ -24,6 +24,21 @@ const {chromium}=require('playwright'),{createServer}=require('node:http'),{read
   await page.locator('#stops').fill('2');
   assert.match(await eva.innerText(),/規則不符/);
   assert.doesNotMatch(await eva.innerText(),/哩／每人/);
+  await page.locator('#alliance').selectOption('星空聯盟');
+  await page.locator('#routeCategory').selectOption('ac_other_pacific_atlantic');
+  await page.locator('#kind').selectOption('oneway');
+  await page.locator('#segments').fill('2');
+  await page.locator('#stops').fill('0');
+  await page.locator('#distance').fill('6500');
+  const ac=page.locator('#products article').filter({hasText:'Aeroplan 其他夥伴：Pacific'});
+  await ac.getByText('92,500 點／每人（不含稅費）').waitFor();
+  await page.locator('#stops').fill('1');
+  assert.match(await ac.innerText(),/請補充中停國家與停留時數/);
+  await page.locator('#stopoverCountry').selectOption('JP');
+  await page.locator('#stopoverHours').fill('48');
+  await ac.getByText('97,500 點／每人（不含稅費）').waitFor();
+  await page.locator('#kind').selectOption('return');
+  await page.locator('#segments').fill('4');
   await page.locator('#alliance').selectOption('天合聯盟');
   await page.locator('#date').fill('2026-12-28');
   await page.locator('#stops').fill('1');
@@ -41,7 +56,7 @@ const {chromium}=require('playwright'),{createServer}=require('node:http'),{read
   assert.equal(errs.length,0,errs.join('\n'));
   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2);
   assert.equal(overflow,false,'mobile horizontal overflow');
-  console.log('PASS '+viewport.width+'px: homepage link, alliance data, EVA eco/biz, invalid stopovers, CI new-rule rejection, multi-city planner and input cleared');
+  console.log('PASS '+viewport.width+'px: homepage link, alliance data, EVA eco/biz, Aeroplan stopover pricing, invalid stopovers, CI new-rule rejection, multi-city planner and input cleared');
   await page.close();
  }
  }finally{if(browser)await browser.close();server.close()}
