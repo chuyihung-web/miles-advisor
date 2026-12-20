@@ -466,6 +466,166 @@
       "status": "rules_only",
       "source": "https://www.flyingblue.com/en/earn-spend/flights/rewards?country=UK",
       "notes": "依官方即時搜尋報價，不將最低促銷價視為固定價格。"
+    },
+    {
+      "program": "aeroplan",
+      "alliance": "星空聯盟",
+      "mode": "distance",
+      "status": "verified",
+      "source": "https://www.aircanada.com/content/dam/aircanada/loyalty-content/documents/flight-rewards-chart-en.pdf",
+      "rulesSource": "https://www.aircanada.com/ca/en/aco/home/aeroplan/legal/aeroplan-flight-reward-policy.html",
+      "stopoverSource": "https://www.aircanada.com/ca/en/ado/home/aeroplan/redeem/air-canada.html",
+      "checkedOn": "2026-12-20",
+      "rules": {
+        "oneway": {
+          "maxSegments": 6,
+          "maxStops": 1,
+          "maxOpens": 0
+        }
+      },
+      "allowedCabins": [
+        "eco",
+        "biz"
+      ],
+      "stopoverFeePoints": 5000,
+      "stopoverCountries": [
+        "IN",
+        "GB",
+        "FR",
+        "DE",
+        "NL",
+        "CH",
+        "AT",
+        "IT",
+        "ES",
+        "FI",
+        "SE",
+        "DK",
+        "NO",
+        "TR",
+        "QA",
+        "AE",
+        "RW",
+        "ZA",
+        "KE",
+        "ET"
+      ],
+      "notes": "僅為所選 Other Partners 航線類別之單程基礎點數估算。全部實際營運航空須符合該固定表，不可混用 Air Canada 或 Select Partners。中停需符合時間、國家及不開口條件；實際路線、可用機位、稅費及夥伴訂位費仍須官方確認。 此產品限 RwandAir 實際營運、Atlantic 區內，2026-12-16 起加入；不是台灣到歐洲的票價。",
+      "id": "ac_rw_atlantic",
+      "name": "Aeroplan × RwandAir（Atlantic 區內）",
+      "routeCategory": "ac_rw_atlantic",
+      "from": "2026-12-16",
+      "partnerSource": "https://www.aircanada.com/ca/en/aco/home/aeroplan/news/aeroplan-welcomes-RwandAir-as-newest-air-redemption-partner.html",
+      "bands": [
+        {
+          "max": 1000,
+          "eco": 7500,
+          "biz": 12500
+        },
+        {
+          "max": 2000,
+          "eco": 15000,
+          "biz": 22500
+        },
+        {
+          "max": 4000,
+          "eco": 30000,
+          "biz": 40000
+        },
+        {
+          "max": 6000,
+          "eco": 42500,
+          "biz": 70000
+        },
+        {
+          "max": null,
+          "eco": 50000,
+          "biz": 95000
+        }
+      ],
+      "unit": "點"
+    },
+    {
+      "program": "aeroplan",
+      "alliance": "星空聯盟",
+      "mode": "distance",
+      "status": "verified",
+      "source": "https://www.aircanada.com/content/dam/aircanada/loyalty-content/documents/flight-rewards-chart-en.pdf",
+      "rulesSource": "https://www.aircanada.com/ca/en/aco/home/aeroplan/legal/aeroplan-flight-reward-policy.html",
+      "stopoverSource": "https://www.aircanada.com/ca/en/ado/home/aeroplan/redeem/air-canada.html",
+      "checkedOn": "2026-12-20",
+      "rules": {
+        "oneway": {
+          "maxSegments": 6,
+          "maxStops": 1,
+          "maxOpens": 0
+        }
+      },
+      "allowedCabins": [
+        "eco",
+        "biz"
+      ],
+      "stopoverFeePoints": 5000,
+      "stopoverCountries": [
+        "TW",
+        "JP",
+        "KR",
+        "HK",
+        "SG",
+        "TH",
+        "MY",
+        "VN",
+        "PH",
+        "ID",
+        "IN",
+        "GB",
+        "FR",
+        "DE",
+        "NL",
+        "CH",
+        "AT",
+        "IT",
+        "ES",
+        "FI",
+        "SE",
+        "DK",
+        "NO",
+        "TR",
+        "QA",
+        "AE",
+        "RW",
+        "ZA",
+        "KE",
+        "ET"
+      ],
+      "notes": "僅為所選 Other Partners 航線類別之單程基礎點數估算。全部實際營運航空須符合該固定表，不可混用 Air Canada 或 Select Partners。中停需符合時間、國家及不開口條件；實際路線、可用機位、稅費及夥伴訂位費仍須官方確認。 Pacific 與 Atlantic 定義依官方區域圖；完整飛行距離依航空公司計價，非僅直線距離。",
+      "id": "ac_other_pacific_atlantic",
+      "name": "Aeroplan 其他夥伴：Pacific ↔ Atlantic（北亞－歐洲）",
+      "routeCategory": "ac_other_pacific_atlantic",
+      "from": "2026-06-01",
+      "bands": [
+        {
+          "max": 2500,
+          "eco": 25000,
+          "biz": 47500
+        },
+        {
+          "max": 5000,
+          "eco": 40000,
+          "biz": 75000
+        },
+        {
+          "max": 7000,
+          "eco": 60000,
+          "biz": 92500
+        },
+        {
+          "max": null,
+          "eco": 75000,
+          "biz": 130000
+        }
+      ],
+      "unit": "點"
     }
   ]
 }
