@@ -55,3 +55,30 @@ test('Cathay preview not eligible for premium economy or unverified estimates',(
  assert.equal(E.quote(p,{...trip,kind:'multi',segments:7,stops:6},'2026-12-20').status,'invalid');
  assert.equal(E.quote(p,{...trip,kind:'multi',distance:6500},'2026-12-20').miles,undefined);
 });
+
+test('RwandAir official entry date and Atlantic example bands',()=>{
+ const p=get('ac_rw_atlantic'),t={...trip,routeCategory:'ac_rw_atlantic',distance:1000};
+ assert.equal(E.quote(p,t,'2026-12-15').status,'unavailable');
+ for(const [distance,eco,biz] of [[1000,7500,12500],[1001,15000,22500],[2000,15000,22500],[2001,30000,40000],[4000,30000,40000],[4001,42500,70000],[6000,42500,70000],[6001,50000,95000]]){
+  assert.equal(E.quote(p,{...t,distance,cabin:'eco'},'2026-12-20').miles,eco);
+  assert.equal(E.quote(p,{...t,distance,cabin:'biz'},'2026-12-20').miles,biz);
+ }
+ assert.equal(E.quote(p,{...t,routeCategory:'ac_other_pacific_atlantic'},'2026-12-20').status,'lookup_required');
+});
+test('Pacific-Atlantic Other Partners are separate from intra-Atlantic bands',()=>{
+ const p=get('ac_other_pacific_atlantic'),t={...trip,routeCategory:'ac_other_pacific_atlantic'};
+ for(const [distance,eco,biz] of [[2500,25000,47500],[2501,40000,75000],[5001,60000,92500],[7000,60000,92500],[7001,75000,130000]]){
+  assert.equal(E.quote(p,{...t,distance,cabin:'eco'},'2026-12-20').miles,eco);
+  assert.equal(E.quote(p,{...t,distance,cabin:'biz'},'2026-12-20').miles,biz);
+ }
+});
+test('Aeroplan compliant stopovers add exactly 5,000 and never assume missing facts',()=>{
+ const p=get('ac_other_pacific_atlantic'),t={...trip,routeCategory:'ac_other_pacific_atlantic',segments:2,stops:1,distance:6500};
+ const quote=extra=>E.quote(p,{...t,...extra},'2026-12-20');
+ assert.equal(quote({}).status,'lookup_required');
+ assert.equal(quote({stopoverCountry:'JP',stopoverHours:48}).miles,97500);
+ for(const country of ['CA','US','CN'])assert.equal(quote({stopoverCountry:country,stopoverHours:48}).status,'invalid');
+ for(const hours of [24,1081])assert.equal(quote({stopoverCountry:'JP',stopoverHours:hours}).status,'invalid');
+ assert.equal(quote({stopoverCountry:'XX',stopoverHours:48}).status,'lookup_required');
+ assert.equal(quote({stopoverCountry:'JP',stopoverHours:48,opens:1}).status,'invalid');
+});
