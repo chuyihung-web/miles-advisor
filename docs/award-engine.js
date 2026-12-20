@@ -36,9 +36,15 @@ function quote(p,trip,date){
   if(errors.length)return {status:'lookup_required',errors,reason:'未完整建模，不提供估算'};
   let miles=null;
   if(p.mode==='fixed')miles=p.prices?.[trip.cabin];
-  if(p.mode==='distance'&&Number.isFinite(trip.distance)&&trip.distance>0)miles=p.bands?.find(b=>trip.distance<=b.max)?.[trip.cabin];
+  if(p.mode==='distance'&&Number.isFinite(trip.distance)&&trip.distance>0)miles=p.bands?.find(b=>(b.max===null||trip.distance<=b.max))?.[trip.cabin];
   if(p.mode==='regional')miles=p.prices?.[p.routeCategory||trip.originRegion]?.[p.routeCategory||trip.destinationRegion]?.[trip.kind]?.[trip.cabin];
-  if(p.mode==='region_distance'&&Number.isFinite(trip.distance)&&trip.distance>0)miles=p.prices?.[trip.originRegion]?.[trip.destinationRegion]?.find(b=>trip.distance<=b.max)?.[trip.cabin];
+  if(p.mode==='region_distance'&&Number.isFinite(trip.distance)&&trip.distance>0)miles=p.prices?.[trip.originRegion]?.[trip.destinationRegion]?.find(b=>(b.max===null||trip.distance<=b.max))?.[trip.cabin];
+  if(Number.isFinite(miles)&&miles>0&&p.stopoverFeePoints&&trip.stops>0){
+    if(!trip.stopoverCountry||!Number.isFinite(trip.stopoverHours))return {status:'lookup_required',reason:'請補充中停國家與停留時數'};
+    if(['CA','US','CN'].includes(trip.stopoverCountry)||trip.stopoverHours<=24||trip.stopoverHours>45*24)return {status:'invalid',errors:['中停國家或時長不符合規定']};
+    if(!p.stopoverCountries?.includes(trip.stopoverCountry))return {status:'lookup_required',reason:'此中停國家尚未建模，須官方核對'};
+    miles+=p.stopoverFeePoints*trip.stops;
+  }
   return Number.isFinite(miles)&&miles>0?{status:'estimate',miles}:{status:'lookup_required'};
 }
 const api={active,ruleCheck,quote,modes};if(typeof module!=='undefined')module.exports=api;else root.AwardEngine=api;
