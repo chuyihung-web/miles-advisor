@@ -12,6 +12,46 @@ test('invalid itinerary counts cannot quote',()=>{for(const t of [{segments:0},{
 test('new China Airlines return award disallows stopovers',()=>assert.equal(E.ruleCheck(get('ci_skyteam_new'),{...trip,kind:'return',stops:1}).length,1));
 test('EVA round-the-world published mileage and limits',()=>{const p=get('br_star_rtw'),t={...trip,kind:'rtw',segments:10,stops:7};for(const [cabin,miles] of Object.entries({eco:180000,biz:325000,first:480000}))assert.deepEqual(E.quote(p,{...t,cabin},'2026-12-14'),{status:'estimate',miles});assert.equal(E.quote(p,{...t,segments:11},'2026-12-14').status,'invalid')});
 
-test('JAL distance chart boundaries and combined stopover limits',()=>{const p=get('jal_oneworld'),t={...trip,kind:'multi',distance:4000};assert.equal(E.quote(p,t,'2026-12-14').miles,48000);assert.equal(E.quote(p,{...t,distance:4001},'2026-12-14').miles,80000);assert.equal(E.quote(p,{...t,distance:50001},'2026-12-14').status,'lookup_required');assert.equal(E.quote(p,{...t,stops:7,opens:1},'2026-12-14').status,'invalid')});
+test('JAL distance chart boundaries and combined stopover limits',()=>{const p=get('jal_oneworld'),t={...trip,kind:'multi',distance:4000};assert.equal(E.quote(p,t,'2026-12-14').miles,48000);assert.equal(E.quote(p,{...t,distance:4001},'2026-12-14').miles,80000);assert.equal(E.quote(p,{...t,distance:50001},'2026-12-14').status,'lookup_required');assert.equal(E.quote(p,{...t,segments:8,stops:7,opens:1},'2026-12-14').status,'invalid')});
 test('EVA regional prices require matching route category',()=>{const p=get('br_own_europe'),t={...trip,routeCategory:'europe'};assert.equal(E.quote(p,t,'2026-12-14').miles,75000);assert.equal(E.quote(p,{...t,kind:'return'},'2026-12-14').miles,150000);assert.equal(E.quote(p,{...t,routeCategory:'asia'},'2026-12-14').status,'lookup_required')});
 test('Flying Blue never returns a fixed quote',()=>assert.equal(E.quote(get('fb_dynamic'),trip,'2026-12-14').miles,undefined));
+
+test('EVA Asia-Europe economy and business, single and return',()=>{
+ const p=get('br_own_europe'),t={...trip,routeCategory:'europe'};
+ for(const [cabin,oneway,roundtrip] of [['eco',50000,100000],['biz',75000,150000]]){
+  assert.equal(E.quote(p,{...t,cabin,kind:'oneway',segments:1},'2026-12-20').miles,oneway);
+  assert.equal(E.quote(p,{...t,cabin,kind:'return',segments:2},'2026-12-20').miles,roundtrip);
+ }
+});
+test('EVA prevents excess longhaul and shorthaul stopovers',()=>{
+ assert.equal(E.quote(get('br_own_europe'),{...trip,kind:'return',segments:4,stops:2,routeCategory:'europe'},'2026-12-20').status,'invalid');
+ assert.equal(E.quote(get('br_own_europe'),{...trip,kind:'return',segments:4,stops:1,routeCategory:'europe'},'2026-12-20').status,'estimate');
+ assert.equal(E.quote(get('br_own_asia'),{...trip,kind:'return',segments:4,stops:1,routeCategory:'asia'},'2026-12-20').status,'invalid');
+ assert.equal(E.quote(get('br_own_europe'),{...trip,kind:'return',segments:4,opens:3,routeCategory:'europe'},'2026-12-20').status,'invalid');
+});
+test('Aeroplan total and direction limits reject invalid counts, never quote unverified price',()=>{
+ const p=get('ac_partner');
+ for(const t of [{segments:7},{segments:3,stops:2},{kind:'return',segments:13},{kind:'return',segments:5,stops:3}])assert.equal(E.quote(p,{...trip,...t},'2026-12-20').status,'invalid');
+ assert.equal(E.quote(p,{...trip,stops:1},'2026-12-20').status,'rules_only');
+});
+test('CI old versus new stopover rules are enforced as invalid not only notes',()=>{
+ const t={...trip,kind:'return',segments:4,stops:1};
+ assert.equal(E.quote(get('ci_skyteam'),t,'2026-12-27').status,'rules_only');
+ assert.equal(E.quote(get('ci_skyteam_new'),t,'2026-12-28').status,'invalid');
+ assert.equal(E.quote(get('ci_skyteam_new'),{...t,stops:0},'2026-12-28').miles,undefined);
+});
+test('JAL North Asia-Europe chart tier economy and business',()=>{
+ const p=get('jal_oneworld'),t={...trip,kind:'multi',distance:6500};
+ assert.equal(E.quote(p,{...t,cabin:'eco'},'2026-12-20').miles,40000);
+ assert.equal(E.quote(p,{...t,cabin:'biz'},'2026-12-20').miles,80000);
+});
+test('invalid count combination and unknown trip kind or cabin',()=>{
+ const p=get('br_own_europe');
+ for(const t of [{segments:1,kind:'return'},{stops:2},{kind:'pizza'},{cabin:'unknown'},{stops:NaN}])assert.equal(E.quote(p,{...trip,...t,routeCategory:'europe'},'2026-12-20').status,'invalid');
+});
+test('Cathay preview not eligible for premium economy or unverified estimates',()=>{
+ const p=get('am_multi');
+ assert.equal(E.quote(p,{...trip,cabin:'prem_eco'},'2026-12-20').status,'invalid');
+ assert.equal(E.quote(p,{...trip,kind:'multi',segments:7,stops:6},'2026-12-20').status,'invalid');
+ assert.equal(E.quote(p,{...trip,kind:'multi',distance:6500},'2026-12-20').miles,undefined);
+});
