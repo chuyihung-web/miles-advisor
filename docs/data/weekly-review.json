@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-14T16:13:38+00:00",
-  "period_start": "2026-12-07T16:13:38.786923+00:00",
+  "generated_at": "2026-12-21T07:44:10+00:00",
+  "period_start": "2026-12-14T07:44:10.735006+00:00",
   "method": "依蒐集紀錄產生的規則式週檢查；尚未接入使用者行為分析或 AI 語意核實。",
   "proposals": [
     {
-      "id": "weekly-verification-2026-12-14",
+      "id": "weekly-verification-2026-12-21",
       "evidence_type": "情報影響",
-      "problem": "本週蒐集 116 筆情報，尚需核實及判斷對查詢流程的影響。",
+      "problem": "本週蒐集 115 筆情報，尚需核實及判斷對查詢流程的影響。",
       "proposal": "核對官方依據，補齊生效/截止日期；確認後才更新規則資料。",
       "evidence_urls": [
-        "https://frequentmiler.com/the-wyndham-christmas-spectacular-experience/",
-        "https://frequentmiler.com/delta-and-chase-discounts-at-radio-city-christmas-spectacular/",
-        "https://onemileatatime.com/news/delta-axing-tokyo-narita-flights-before-route-lauches/",
-        "https://onemileatatime.com/news/ryanair-boeing-737-max-10/",
-        "https://onemileatatime.com/news/sun-phuquoc-airways-boeing-777x/"
+        "https://frequentmiler.com/why-its-worth-tracking-at-least-some-of-your-shopping-portal-earnings-aka-how-2-minutes-got-me-100/",
+        "https://frequentmiler.com/which-delta-million-miler-gift-is-best/",
+        "https://onemileatatime.com/news/hyatt-hotel-refuses-honor-confirmed-suite-upgrade-award/",
+        "https://onemileatatime.com/news/obnoxious-lufthansa-business-class-flyer-vegetarian-meals/",
+        "https://onemileatatime.com/news/st-regis-london/"
       ],
       "acceptance": "每項正式規則具有官方連結、查核日期與適用條件。",
       "status": "待評估"
