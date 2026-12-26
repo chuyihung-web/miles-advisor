@@ -1,0 +1,46 @@
+name: Award engine tests
+on:
+  push:
+    branches:
+      - feature/oneworld-planner
+      - main
+    paths:
+      - 'docs/**'
+      - 'tests/**'
+      - '.github/workflows/award-engine-tests.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'tests/**'
+      - '.github/workflows/award-engine-tests.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-award-engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run award and oneworld regression tests
+        run: node --test tests/*.test.cjs
+
+  test-website:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Playwright for UI tests
+        run: npm install --no-save --package-lock=false playwright@1.62.1
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run desktop and mobile smoke tests
+        run: node tests/ui-smoke.cjs

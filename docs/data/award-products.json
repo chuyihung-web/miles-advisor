@@ -1,0 +1,631 @@
+{
+  "asOf": "2026-12-20",
+  "products": [
+    {
+      "id": "ci_skyteam",
+      "program": "dynasty_flyer",
+      "alliance": "天合聯盟",
+      "name": "華航天合聯盟獎勵",
+      "mode": "regional",
+      "status": "rules_only",
+      "source": "https://www.china-airlines.com/tw/zh/member/miles/redeem/reward-ticket?tab=skyteam-reward-ticket",
+      "until": "2026-12-27",
+      "rules": {
+        "oneway": {
+          "maxSegments": 3,
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {
+          "maxSegments": 6,
+          "maxStops": 1,
+          "maxOpens": 1,
+          "maxSegmentsIncludingOpens": 6
+        }
+      },
+      "notes": "依最高艙等計價；開口與停留須符合區域及方向限制；不可同時跨兩大洋。價格需官方查詢。",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "id": "ci_skyteam_new",
+      "program": "dynasty_flyer",
+      "alliance": "天合聯盟",
+      "name": "華航天合聯盟獎勵（新制）",
+      "mode": "regional",
+      "status": "rules_only",
+      "from": "2026-12-28",
+      "source": "https://www.china-airlines.com/sea/ma/member/announcements/20261125.html",
+      "notes": "2026-12-28 起新開票的來回票不允許中停，里程標準同步調整，改日／改航班重開票費為 USD 100；舊票重開票有過渡規則，須另查。不將舊價套用新制。",
+      "rules": {
+        "return": {
+          "maxStops": 0
+        }
+      },
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "id": "ac_partner",
+      "program": "aeroplan",
+      "alliance": "星空聯盟",
+      "name": "Aeroplan 夥伴獎勵",
+      "mode": "region_distance",
+      "status": "rules_only",
+      "source": "https://www.aircanada.com/ca/en/aco/home/aeroplan/legal/aeroplan-flight-reward-policy.html",
+      "rules": {
+        "oneway": {
+          "maxSegments": 6,
+          "maxStops": 1
+        },
+        "return": {
+          "maxSegments": 12,
+          "maxStops": 2
+        }
+      },
+      "notes": "每方向最多6個飛行航段，整筆訂位最多12段；每方向最多1次中停，最多45天；加拿大、美國及中國不允許中停。中停點不可開口。來回檢查僅為總量，仍須逐方向及地點查核；報價依官方。",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "id": "sq_rtw",
+      "program": "krisflyer",
+      "alliance": "星空聯盟",
+      "name": "KrisFlyer 環球獎勵",
+      "mode": "fixed",
+      "status": "retired",
+      "until": "2024-04-30",
+      "source": "https://www.singaporeair.com/zh_TW/tw/ppsclub-krisflyer/use-miles/redeem-miles/star-alliance-round-the-world-award/",
+      "notes": "2024/5/1起停止提供，不可新開票。"
+    },
+    {
+      "id": "am_multi",
+      "program": "asia_miles",
+      "alliance": "寰宇一家",
+      "name": "亞洲萬里通多航空公司獎勵",
+      "mode": "distance",
+      "status": "preview",
+      "source": "https://www.cathaypacific.com/",
+      "notes": "2026現行條款與已公布的2027條款之多航司獎勵均以最高艙等計算，上限50,000飛行英里、5次中停、2次轉機、2次開口。專屬規劃器可檢查航段；兌換表仍未官方逐項核對（preview）。",
+      "rulesSource": "https://www.cathaypacific.com/content/dam/cx/membership/tncs/cathay-membership-programme-tncs-20260817_en.pdf#page=26",
+      "futureRulesSource": "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-conditions-of-use-2027-enWW.pdf#page=16",
+      "checkedOn": "2026-12-20",
+      "rules": {
+        "oneway": {
+          "maxStops": 5,
+          "maxOpens": 2
+        },
+        "return": {
+          "maxStops": 5,
+          "maxOpens": 2
+        },
+        "multi": {
+          "maxStops": 5,
+          "maxOpens": 2
+        },
+        "rtw": {
+          "maxStops": 5,
+          "maxOpens": 2
+        }
+      },
+      "allowedCabins": [
+        "eco",
+        "biz",
+        "first"
+      ]
+    },
+    {
+      "id": "br_star_rtw",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮星空聯盟環球酬賓機票",
+      "mode": "fixed",
+      "status": "verified",
+      "source": "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/star-alliance/",
+      "rules": {
+        "rtw": {
+          "maxSegments": 10,
+          "maxStops": 7
+        }
+      },
+      "prices": {
+        "eco": 180000,
+        "biz": 325000,
+        "first": 480000
+      },
+      "notes": "僅為里程估算；須另核對跨兩洋、單一方向、出發國、旅行天數及城市國家限制。",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "id": "jal_oneworld",
+      "program": "jal",
+      "alliance": "寰宇一家",
+      "name": "JAL oneworld 多航空公司獎勵",
+      "mode": "distance",
+      "status": "verified",
+      "source": "https://www.jal.co.jp/tw/zhtw/jalmile/use/partner_air/oneworld/miles.html",
+      "rulesSource": "https://www.jal.co.jp/jp/en/jalmile/use/partner_air/oneworld/conditions.html",
+      "rules": {
+        "oneway": {
+          "maxSegments": 8,
+          "maxStops": 7,
+          "maxOpens": 1,
+          "maxStopsAndOpens": 7
+        },
+        "return": {
+          "maxSegments": 8,
+          "maxStops": 7,
+          "maxOpens": 1,
+          "maxStopsAndOpens": 7
+        },
+        "rtw": {
+          "maxSegments": 8,
+          "maxStops": 7,
+          "maxOpens": 1,
+          "maxStopsAndOpens": 7
+        },
+        "multi": {
+          "maxSegments": 8,
+          "maxStops": 7,
+          "maxOpens": 1,
+          "maxStopsAndOpens": 7
+        }
+      },
+      "bands": [
+        {
+          "max": 4000,
+          "eco": 25000,
+          "biz": 48000,
+          "first": 72000
+        },
+        {
+          "max": 8000,
+          "eco": 40000,
+          "biz": 80000,
+          "first": 100000
+        },
+        {
+          "max": 10000,
+          "eco": 50000,
+          "biz": 85000,
+          "first": 110000
+        },
+        {
+          "max": 12000,
+          "eco": 60000,
+          "biz": 110000,
+          "first": 160000
+        },
+        {
+          "max": 14000,
+          "eco": 70000,
+          "biz": 115000,
+          "first": 165000
+        },
+        {
+          "max": 20000,
+          "eco": 90000,
+          "biz": 120000,
+          "first": 170000
+        },
+        {
+          "max": 25000,
+          "eco": 120000,
+          "biz": 150000,
+          "first": 230000
+        },
+        {
+          "max": 29000,
+          "eco": 140000,
+          "biz": 190000,
+          "first": 280000
+        },
+        {
+          "max": 34000,
+          "eco": 150000,
+          "biz": 200000,
+          "first": 300000
+        },
+        {
+          "max": 50000,
+          "eco": 160000,
+          "biz": 220000,
+          "first": 330000
+        }
+      ],
+      "notes": "輸入飛行航段總距離，不含地面航段；停留欄不含地面航段，系統另加開口數。需另查航空公司組合、回頭路、城市及會員居住地限制。混艙按較高艙等。",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "id": "br_own_tw_hkm",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮／立榮自營：台灣－香港／澳門",
+      "mode": "regional",
+      "status": "verified",
+      "routeCategory": "tw_hkm",
+      "source": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "rules": {
+        "oneway": {
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {
+          "maxStops": 0,
+          "maxOpens": 2
+        }
+      },
+      "prices": {
+        "tw_hkm": {
+          "tw_hkm": {
+            "oneway": {
+              "eco": 10000,
+              "biz": 25000
+            },
+            "return": {
+              "eco": 20000,
+              "biz": 50000
+            }
+          }
+        }
+      },
+      "notes": "適用所列航線及長榮／立榮自營國際線。單程不可中停；短程來回不可中停。來回開口須符合區域規定；轉機、實際艙等及機位須另查。",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "id": "br_own_asia",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮／立榮自營：亞洲區內其他航線",
+      "mode": "regional",
+      "status": "verified",
+      "routeCategory": "asia",
+      "source": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "rules": {
+        "oneway": {
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {
+          "maxStops": 0,
+          "maxOpens": 2
+        }
+      },
+      "prices": {
+        "asia": {
+          "asia": {
+            "oneway": {
+              "eco": 17500,
+              "biz": 25000,
+              "prem_eco": 20000
+            },
+            "return": {
+              "eco": 35000,
+              "biz": 50000,
+              "prem_eco": 40000
+            }
+          }
+        }
+      },
+      "notes": "適用所列航線及長榮／立榮自營國際線。單程不可中停；短程來回不可中停。來回開口須符合區域規定；轉機、實際艙等及機位須另查。",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "id": "br_own_oceania",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮／立榮自營：亞洲－大洋洲",
+      "mode": "regional",
+      "status": "verified",
+      "routeCategory": "oceania",
+      "source": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "rules": {
+        "oneway": {
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {
+          "maxStops": 1,
+          "maxOpens": 2
+        }
+      },
+      "prices": {
+        "oceania": {
+          "oceania": {
+            "oneway": {
+              "eco": 50000,
+              "biz": 75000
+            },
+            "return": {
+              "eco": 100000,
+              "biz": 150000
+            }
+          }
+        }
+      },
+      "notes": "適用所列航線及長榮／立榮自營國際線。單程不可中停；長程來回最多中停一次。來回開口須符合區域規定；轉機、實際艙等及機位須另查。",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "id": "br_own_america",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮／立榮自營：亞洲－美洲一般航點",
+      "mode": "regional",
+      "status": "verified",
+      "routeCategory": "america",
+      "source": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "rules": {
+        "oneway": {
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {
+          "maxStops": 1,
+          "maxOpens": 2
+        }
+      },
+      "prices": {
+        "america": {
+          "america": {
+            "oneway": {
+              "eco": 50000,
+              "biz": 75000,
+              "prem_eco": 55000
+            },
+            "return": {
+              "eco": 100000,
+              "biz": 150000,
+              "prem_eco": 110000
+            }
+          }
+        }
+      },
+      "notes": "適用所列航線及長榮／立榮自營國際線。單程不可中停；長程來回最多中停一次。來回開口須符合區域規定；轉機、實際艙等及機位須另查。 美洲指定航點為 ORD、JFK、IAH、DFW、IAD、YYZ。",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "id": "br_own_america_special",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮／立榮自營：亞洲－美洲指定航點",
+      "mode": "regional",
+      "status": "verified",
+      "routeCategory": "america_special",
+      "source": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "rules": {
+        "oneway": {
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {
+          "maxStops": 1,
+          "maxOpens": 2
+        }
+      },
+      "prices": {
+        "america_special": {
+          "america_special": {
+            "oneway": {
+              "eco": 55000,
+              "biz": 80000,
+              "prem_eco": 60000
+            },
+            "return": {
+              "eco": 110000,
+              "biz": 160000,
+              "prem_eco": 120000
+            }
+          }
+        }
+      },
+      "notes": "適用所列航線及長榮／立榮自營國際線。單程不可中停；長程來回最多中停一次。來回開口須符合區域規定；轉機、實際艙等及機位須另查。 美洲指定航點為 ORD、JFK、IAH、DFW、IAD、YYZ。",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "id": "br_own_europe",
+      "program": "infinity_mileagelands",
+      "alliance": "星空聯盟",
+      "name": "長榮／立榮自營：亞洲－歐洲",
+      "mode": "regional",
+      "status": "verified",
+      "routeCategory": "europe",
+      "source": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "rules": {
+        "oneway": {
+          "maxStops": 0,
+          "maxOpens": 0
+        },
+        "return": {
+          "maxStops": 1,
+          "maxOpens": 2
+        }
+      },
+      "prices": {
+        "europe": {
+          "europe": {
+            "oneway": {
+              "eco": 50000,
+              "biz": 75000,
+              "prem_eco": 55000
+            },
+            "return": {
+              "eco": 100000,
+              "biz": 150000,
+              "prem_eco": 110000
+            }
+          }
+        }
+      },
+      "notes": "適用所列航線及長榮／立榮自營國際線。單程不可中停；長程來回最多中停一次。來回開口須符合區域規定；轉機、實際艙等及機位須另查。",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "id": "fb_dynamic",
+      "program": "flying_blue",
+      "alliance": "天合聯盟",
+      "name": "Flying Blue 獎勵機票",
+      "mode": "dynamic",
+      "status": "rules_only",
+      "source": "https://www.flyingblue.com/en/earn-spend/flights/rewards?country=UK",
+      "notes": "依官方即時搜尋報價，不將最低促銷價視為固定價格。"
+    },
+    {
+      "program": "aeroplan",
+      "alliance": "星空聯盟",
+      "mode": "distance",
+      "status": "verified",
+      "source": "https://www.aircanada.com/content/dam/aircanada/loyalty-content/documents/flight-rewards-chart-en.pdf",
+      "rulesSource": "https://www.aircanada.com/ca/en/aco/home/aeroplan/legal/aeroplan-flight-reward-policy.html",
+      "stopoverSource": "https://www.aircanada.com/ca/en/ado/home/aeroplan/redeem/air-canada.html",
+      "checkedOn": "2026-12-20",
+      "rules": {
+        "oneway": {
+          "maxSegments": 6,
+          "maxStops": 1,
+          "maxOpens": 0
+        }
+      },
+      "allowedCabins": [
+        "eco",
+        "biz"
+      ],
+      "stopoverFeePoints": 5000,
+      "stopoverCountries": [
+        "IN",
+        "GB",
+        "FR",
+        "DE",
+        "NL",
+        "CH",
+        "AT",
+        "IT",
+        "ES",
+        "FI",
+        "SE",
+        "DK",
+        "NO",
+        "TR",
+        "QA",
+        "AE",
+        "RW",
+        "ZA",
+        "KE",
+        "ET"
+      ],
+      "notes": "僅為所選 Other Partners 航線類別之單程基礎點數估算。全部實際營運航空須符合該固定表，不可混用 Air Canada 或 Select Partners。中停需符合時間、國家及不開口條件；實際路線、可用機位、稅費及夥伴訂位費仍須官方確認。 此產品限 RwandAir 實際營運、Atlantic 區內，2026-12-16 起加入；不是台灣到歐洲的票價。",
+      "id": "ac_rw_atlantic",
+      "name": "Aeroplan × RwandAir（Atlantic 區內）",
+      "routeCategory": "ac_rw_atlantic",
+      "from": "2026-12-16",
+      "partnerSource": "https://www.aircanada.com/ca/en/aco/home/aeroplan/news/aeroplan-welcomes-RwandAir-as-newest-air-redemption-partner.html",
+      "bands": [
+        {
+          "max": 1000,
+          "eco": 7500,
+          "biz": 12500
+        },
+        {
+          "max": 2000,
+          "eco": 15000,
+          "biz": 22500
+        },
+        {
+          "max": 4000,
+          "eco": 30000,
+          "biz": 40000
+        },
+        {
+          "max": 6000,
+          "eco": 42500,
+          "biz": 70000
+        },
+        {
+          "max": null,
+          "eco": 50000,
+          "biz": 95000
+        }
+      ],
+      "unit": "點"
+    },
+    {
+      "program": "aeroplan",
+      "alliance": "星空聯盟",
+      "mode": "distance",
+      "status": "verified",
+      "source": "https://www.aircanada.com/content/dam/aircanada/loyalty-content/documents/flight-rewards-chart-en.pdf",
+      "rulesSource": "https://www.aircanada.com/ca/en/aco/home/aeroplan/legal/aeroplan-flight-reward-policy.html",
+      "stopoverSource": "https://www.aircanada.com/ca/en/ado/home/aeroplan/redeem/air-canada.html",
+      "checkedOn": "2026-12-20",
+      "rules": {
+        "oneway": {
+          "maxSegments": 6,
+          "maxStops": 1,
+          "maxOpens": 0
+        }
+      },
+      "allowedCabins": [
+        "eco",
+        "biz"
+      ],
+      "stopoverFeePoints": 5000,
+      "stopoverCountries": [
+        "TW",
+        "JP",
+        "KR",
+        "HK",
+        "SG",
+        "TH",
+        "MY",
+        "VN",
+        "PH",
+        "ID",
+        "IN",
+        "GB",
+        "FR",
+        "DE",
+        "NL",
+        "CH",
+        "AT",
+        "IT",
+        "ES",
+        "FI",
+        "SE",
+        "DK",
+        "NO",
+        "TR",
+        "QA",
+        "AE",
+        "RW",
+        "ZA",
+        "KE",
+        "ET"
+      ],
+      "notes": "僅為所選 Other Partners 航線類別之單程基礎點數估算。全部實際營運航空須符合該固定表，不可混用 Air Canada 或 Select Partners。中停需符合時間、國家及不開口條件；實際路線、可用機位、稅費及夥伴訂位費仍須官方確認。 Pacific 與 Atlantic 定義依官方區域圖；完整飛行距離依航空公司計價，非僅直線距離。",
+      "id": "ac_other_pacific_atlantic",
+      "name": "Aeroplan 其他夥伴：Pacific ↔ Atlantic（北亞－歐洲）",
+      "routeCategory": "ac_other_pacific_atlantic",
+      "from": "2026-06-01",
+      "bands": [
+        {
+          "max": 2500,
+          "eco": 25000,
+          "biz": 47500
+        },
+        {
+          "max": 5000,
+          "eco": 40000,
+          "biz": 75000
+        },
+        {
+          "max": 7000,
+          "eco": 60000,
+          "biz": 92500
+        },
+        {
+          "max": null,
+          "eco": 75000,
+          "biz": 130000
+        }
+      ],
+      "unit": "點"
+    }
+  ]
+}

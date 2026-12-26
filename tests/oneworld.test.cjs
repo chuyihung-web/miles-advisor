@@ -1,0 +1,7 @@
+const test=require('node:test'),assert=require('node:assert/strict'),E=require('../docs/oneworld-engine.js');
+test('every distance band boundary',()=>{for(let i=0;i<E.chart.length;i++){const r=E.chart[i];for(let c=1;c<=3;c++){assert.equal(E.quote(r[0],c).miles,r[c]);if(i)assert.equal(E.quote(E.chart[i-1][0]+1,c).zone,i+1)}}assert.equal(E.quote(50001,2),null);assert.equal(E.quote(0,1),null);assert.equal(E.quote(100,4),null)});
+test('distance symmetry and missing coordinates',()=>{assert.equal(E.distance('TPE','HND'),E.distance('HND','TPE'));assert.equal(E.distance('TPE','XXX'),null);assert.ok(E.distance('TPE','HND')>1000)});
+const airports={TPE:{city:'台北',country:'台灣'},HND:{city:'東京',country:'日本'},KUL:{city:'吉隆坡',country:'馬來西亞'}};
+const legs=[{from:'TPE',to:'HND',airline:'JL',cabin:1,stay:'stop',miles:1300},{from:'HND',to:'KUL',airline:'JL',cabin:2,stay:'stop',miles:3300},{from:'KUL',to:'TPE',airline:'MH',cabin:1,stay:'stop',miles:2000}];
+test('mixed cabin and carrier count',()=>{const r=E.validate(legs,airports);assert.deepEqual(r.errors,[]);assert.equal(r.cabin,2);assert.equal(r.total,6600);assert.equal(E.quote(r.total,r.cabin).miles,100000);assert.ok(E.validate(legs.map(x=>({...x,airline:x.airline==='MH'?'CX':'JL'})),airports).errors.length)});
+test('invalid distance and country',()=>{assert.ok(E.validate(legs.map(x=>({...x,miles:null})),airports).errors.length);assert.ok(E.validate(legs.slice(0,2),airports).errors.length)});
