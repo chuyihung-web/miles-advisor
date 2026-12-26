@@ -1,8 +1,47 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T07:19:31+00:00",
-  "last_success_at": "2026-12-25T07:19:31+00:00",
+  "updated_at": "2026-12-26T06:56:03+00:00",
+  "last_success_at": "2026-12-26T06:56:03+00:00",
   "articles": [
+    {
+      "id": "40fcaf177f804854274d1c44",
+      "source_id": "frequent-miler",
+      "source": "Frequent Miler",
+      "url": "https://frequentmiler.com/2026s-deal-of-the-year-frequent-miler-on-the-air-ep389-12-25-26/",
+      "title": "2026’s Deal of the Year | Frequent Miler on the Air Ep389 | 12-25-26",
+      "published_at": "2026-12-25T23:45:59+00:00",
+      "collected_at": "2026-12-26T06:56:03+00:00",
+      "verification": "待核實",
+      "official_evidence": null,
+      "fingerprint": "37c6d66660dc8e832456f41ebb9e36e0ee5cd680d285a6392ecb04fc1846b8c5",
+      "category": "限時優惠"
+    },
+    {
+      "id": "924529e16be7cec7f5b60934",
+      "source_id": "one-mile-at-a-time",
+      "source": "One Mile at a Time",
+      "url": "https://onemileatatime.com/news/cheval-blanc-pitrizza-costa-smeralda-sardinia/",
+      "title": "64-Key Cheval Blanc Pitrizza Costa Smeralda Sardinia Opens Summer 2027",
+      "published_at": "2026-12-25T16:15:40+00:00",
+      "collected_at": "2026-12-26T06:56:03+00:00",
+      "verification": "待核實",
+      "official_evidence": null,
+      "fingerprint": "704c341f836c48e55048dc6a2a8e22d17bb1bc7b33cc8a3f73a6a3604955d38a",
+      "category": "其他"
+    },
+    {
+      "id": "83758cd5be87611602067f52",
+      "source_id": "one-mile-at-a-time",
+      "source": "One Mile at a Time",
+      "url": "https://onemileatatime.com/reviews/credit-cards/best-credit-card-duos/",
+      "title": "Best Credit Card Combinations For Maximizing Points: The Duos To Consider",
+      "published_at": "2026-12-25T10:34:51+00:00",
+      "collected_at": "2026-12-26T06:56:03+00:00",
+      "verification": "待核實",
+      "official_evidence": null,
+      "fingerprint": "9a45fed3b613d4f1896cae3a0223d7c489ab5eae9ebf0221c759402d79115b58",
+      "category": "其他"
+    },
     {
       "id": "1ef914136f4ed0b95169d2ed",
       "source_id": "frequent-miler",
@@ -1205,13 +1244,14 @@
       "source_id": "frequent-miler",
       "source": "Frequent Miler",
       "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
-      "title": "Up to 65% transfer bonus to Japan Airlines Mileage Bank from Rove Miles",
-      "published_at": "2026-12-18T13:45:42+00:00",
+      "title": "(Extended) Up to 65% transfer bonus to Japan Airlines Mileage Bank from Rove Miles",
+      "published_at": "2026-12-25T22:45:02+00:00",
       "collected_at": "2026-12-19T05:53:18+00:00",
       "verification": "待核實",
       "official_evidence": null,
-      "fingerprint": "2c59e0f51e712e7387933392a1f9fc9ac0075faee52874e93a1f699b9dd62c8a",
-      "category": "轉點資訊"
+      "fingerprint": "0580ff71f37056f350d4b6b24036cdb070631ff6e68098cc0148659718d9cc81",
+      "category": "轉點資訊",
+      "changed_at": "2026-12-26T06:56:05+00:00"
     },
     {
       "id": "608970bb3f9cbc40207c149b",
@@ -8679,9 +8719,9 @@
     }
   ],
   "latest_run": {
-    "run_id": "51746341057",
-    "started_at": "2026-12-25T07:19:31+00:00",
-    "finished_at": "2026-12-25T07:19:34+00:00",
+    "run_id": "51912148691",
+    "started_at": "2026-12-26T06:56:03+00:00",
+    "finished_at": "2026-12-26T06:56:05+00:00",
     "status": "success",
     "registry": "google_sheets",
     "registry_error": null,
@@ -8689,8 +8729,8 @@
       {
         "source_id": "frequent-miler",
         "source": "Frequent Miler",
-        "checked_at": "2026-12-25T07:19:31+00:00",
-        "new": 6,
+        "checked_at": "2026-12-26T06:56:03+00:00",
+        "new": 1,
         "changed": 1,
         "status": "success_new",
         "fetched": 20
@@ -8698,8 +8738,8 @@
       {
         "source_id": "one-mile-at-a-time",
         "source": "One Mile at a Time",
-        "checked_at": "2026-12-25T07:19:31+00:00",
-        "new": 8,
+        "checked_at": "2026-12-26T06:56:03+00:00",
+        "new": 2,
         "changed": 0,
         "status": "success_new",
         "fetched": 25
@@ -8707,7 +8747,7 @@
       {
         "source_id": "finnair-rules",
         "source": "Finnair Plus 官方規則",
-        "checked_at": "2026-12-25T07:19:31+00:00",
+        "checked_at": "2026-12-26T06:56:03+00:00",
         "new": 0,
         "changed": 0,
         "status": "skipped",
@@ -8716,7 +8756,7 @@
       {
         "source_id": "eva-awards",
         "source": "長榮航空 Infinity MileageLands 獎勵機票",
-        "checked_at": "2026-12-25T07:19:31+00:00",
+        "checked_at": "2026-12-26T06:56:03+00:00",
         "new": 0,
         "changed": 0,
         "status": "skipped",
